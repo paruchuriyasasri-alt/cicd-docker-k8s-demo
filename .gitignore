@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.log
+.idea/
+*.iml
+.terraform/
+*.tfstate
+*.tfstate.backup
+.DS_Store
